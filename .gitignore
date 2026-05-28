@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit private keys or local secrets.
+*.pem
+id_*
+*.key
+.env
+
